@@ -409,3 +409,8 @@
 .ops-nav-item.active .ops-nav-icon {
   filter: drop-shadow(0 0 6px rgba(0, 240, 255, 0.8));
 }
+
+/* Bionic Reading editor plugin */
+.monaco-editor .bionic-fixation {
+  font-weight: 800;
+}
